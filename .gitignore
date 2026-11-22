@@ -1,0 +1,22 @@
+# Project place file
+/RobloxOyun.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Selene'in Roblox API listesi (tools/typecheck.py yoksa kendisi üretir)
+roblox.yml
+
+*.blend1
+
+__pycache__/
+
+# Yapay zekadan gelen buyuk ham simge JPG'leri (tools/icons/cutout.py bunlardan assets/icons/*.png uretir)
+assets/icons/new/*.jpg
+
+# graphify onbellegi ve maliyet izleyici (grafik graphify-out/graph.json depoda)
+graphify-out/cache/
+graphify-out/cost.json
