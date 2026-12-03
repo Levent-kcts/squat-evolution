@@ -2,7 +2,7 @@
 
 A live multiplayer simulator game on Roblox. Players train their legs, kick through 100 walls across two worlds, hatch pets, rebirth for permanent multipliers and compete on global leaderboards.
 
-> **Play it:** [Roblox game page](ROBLOX_GAME_LINK_HERE)
+> **Play it:** [Roblox game page](https://www.roblox.com/games/110682495880484)
 
 <!-- Add 2-3 screenshots or a short GIF here: lobby, wall smash, egg reveal -->
 
